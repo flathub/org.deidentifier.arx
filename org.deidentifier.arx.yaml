@@ -117,8 +117,8 @@ modules:
         path: org.deidentifier.arx.svg
 
       - type: file
-        url: https://github.com/arx-deidentifier/arx/releases/download/v3.9.2/arx-3.9.2-gtk-64.jar
-        sha256: e50a472b7aad158cae7fef86fb4baf85a1f5c2982a97ab8c77e73cf9535368b7
+        url: https://github.com/arx-deidentifier/arx/releases/download/v3.9.3/arx-3.9.3-gtk-64.jar
+        sha256: 3282b86c55dcc28f2010550976206c5d7fbba42abdf317c67eafe023754fa487
         dest-filename: arx-gtk-64.jar
         x-checker-data:
           type: json
